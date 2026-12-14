@@ -4,7 +4,10 @@
 
 ### [Открыть интерактивную визитку ↗](https://papakhinairina.github.io/PapakhinaIrina/)
 
-React · TypeScript · Next.js · Effector · Redux
+<picture>
+  <source media="(max-width: 700px)" srcset="./profile-mobile.png">
+  <img width="100%" src="./profile.png" alt="Фронтенд: React, TypeScript, Next.js, JavaScript. Архитектура: FSD, Effector, Redux, REST API, GraphQL. Дизайн-системы: Ant Design, Material UI, Tailwind CSS, SCSS. Инструменты: Webpack, Rsbuild, Storybook, Git, CI/CD.">
+</picture>
 
 </div>
 
@@ -35,18 +38,4 @@ React · TypeScript · Next.js · Effector · Redux
 
  - :small_blue_diamond: :pencil: Узнай больше из моего [CV](https://ramenskoye.hh.ru/resume/88518db9ff0bc6a90e0039ed1f45623961734d)
  - :telephone_receiver: Связаться со мной [![Telegram Badge](https://img.shields.io/badge/-@papakhina_irina-blue?style=flat&logo=Telegram&logoColor=white)](https://t.me/@papakhina_irina)
-  </div> 
-  
-  ---
-  
-  ### :hammer_and_wrench: Languages and Tools :
-  
-  <div>
-    <img src="https://github.com/devicons/devicon/blob/master/icons/javascript/javascript-original.svg" title="JavaScript" alt="JavaScript" width="40" height="40"/>&nbsp;
-    <img src="https://github.com/devicons/devicon/blob/master/icons/react/react-original-wordmark.svg" title="React" alt="React" width="40" height="40"/>&nbsp;
-    <img src="https://github.com/devicons/devicon/blob/master/icons/typescript/typescript-original.svg" title="TypeScript" alt="TypeScript" width="40" height="40"/>&nbsp;
-    <img src="https://github.com/devicons/devicon/blob/master/icons/redux/redux-original.svg" title="Redux" alt="Redux" width="40" height="40"/>&nbsp;
-    <img src="https://github.com/devicons/devicon/blob/master/icons/materialui/materialui-original.svg" title="MaterialUI" alt="MaterialUI" width="40" height="40"/>&nbsp;
-    <img src="https://github.com/devicons/devicon/blob/master/icons/html5/html5-original.svg" title="HTML5" alt="HTML" width="40" height="40"/>&nbsp;
-    <img src="https://github.com/devicons/devicon/blob/master/icons/git/git-original-wordmark.svg" title="Git" **alt="Git" width="40" height="40"/> 
   </div>
