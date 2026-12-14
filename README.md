@@ -1,9 +1,16 @@
-<div align="center" > <h3> Всем привет! :metal: </h3> </div>
-<div align="center"> <h3> Я - Frontend разработчик (React)</h3> </div>
+<div align="center">
+
+## Ирина Папахина · Senior Frontend Developer
+
+### [Открыть интерактивную визитку ↗](https://papakhinairina.github.io/PapakhinaIrina/)
+
+React · TypeScript · Next.js · Effector · Redux
+
+</div>
+
+Проектирую архитектуру приложений, развиваю дизайн-системы и создаю интерфейсы для работы с десятками тысяч записей.
 
 <div align="center">
-  <img src="https://media.giphy.com/media/uB86ZyWQsnFSGYe2sA/giphy.gif" width="480" height="480" />
-  
  <div id="badges">
    <a href="https://www.linkedin.com/in/irina-papakhina-52598524a/">
   <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
